@@ -9,7 +9,6 @@
 </p>
 
 <div align="center">
-  <img src="https://img.shields.io/github/followers/sahiljadhav5408-coder?style=for-the-badge&logo=github&color=0077B5" alt="GitHub followers" />
   <img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20%2F%20MIS%20Roles-217346?style=for-the-badge" alt="Open to work" />
 </div>
 
@@ -64,6 +63,29 @@
 
 ---
 
+<h3 align="center">📊 Live Profile Dashboard</h3>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0077B5&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+MIS+Reporting;Excel+%7C+Power+BI+%7C+SQL+%7C+Python;Turning+data+into+insights" alt="Animated intro" />
+</div>
+
+<br>
+
+<div align="center">
+  <a href="https://github.com/sahiljadhav5408-coder?tab=followers">
+    <img src="https://img.shields.io/github/followers/sahiljadhav5408-coder?style=for-the-badge&logo=github&label=Followers&color=0077B5" alt="Followers" />
+  </a>
+  <a href="https://github.com/sahiljadhav5408-coder?tab=following">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsahiljadhav5408-coder&query=%24.following&label=Following&style=for-the-badge&logo=github&color=6f42c1" alt="Following" />
+  </a>
+  <a href="https://github.com/sahiljadhav5408-coder?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fsahiljadhav5408-coder&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=217346" alt="Public repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=sahiljadhav5408-coder&label=Profile%20Views&color=D14836&style=for-the-badge" alt="Profile views" />
+</div>
+
+---
+
 <h3 align="center">📂 About Me</h3>
 
 <details open>
@@ -86,25 +108,6 @@
   <br>
   Entry-level Data Analyst / MIS reporting roles where I can turn data into clear insights.
 </details>
-
----
-
-<h3 align="center">📈 GitHub Activity</h3>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake.svg" />
-  </picture>
-</div>
-
-<br>
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahiljadhav5408-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahiljadhav5408-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</div>
 
 ---
 
