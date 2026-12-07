@@ -13,9 +13,9 @@
 <h3 align="center">🛠️ Skills &amp; Tools</h3>
 
 <div data-importer="techs" align="center">
-  <img src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/main/icons/excel.png" height="45" alt="Microsoft Excel" />
+  <img src="PASTE_EXCEL_LINK_HERE" height="45" alt="Microsoft Excel" />
   <img width="14" />
-  <img src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/main/icons/powerbi.svg" height="45" alt="Power BI" />
+  <img src="PASTE_POWERBI_LINK_HERE" height="45" alt="Power BI" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="SQL" />
   <img width="14" />
