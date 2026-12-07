@@ -13,9 +13,9 @@
 <h3 align="center">🛠️ Skills &amp; Tools</h3>
 
 <div data-importer="techs" align="center">
-  <img src="icons/excel.png" height="45" alt="Microsoft Excel" />
+  <img src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/main/icons/excel.png" height="45" alt="Microsoft Excel" />
   <img width="14" />
-  <img src="icons/powerbi.svg" height="45" alt="Power BI" />
+  <img src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/main/icons/powerbi.svg" height="45" alt="Power BI" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="SQL" />
   <img width="14" />
@@ -32,6 +32,26 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git" />
   <img width="14" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub" />
+</div>
+
+###
+
+<h3 align="center">📈 GitHub Activity</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sahiljadhav5408-coder/sahiljadhav5408-coder/output/github-snake.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sahiljadhav5408-coder&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+</div>
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahiljadhav5408-coder&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
 
 ###
