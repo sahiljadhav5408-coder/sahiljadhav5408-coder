@@ -134,6 +134,9 @@
   <a href="https://www.linkedin.com/in/sahil-jadhav-847a3b256/">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
   </a>
+  <a href="https://sahil-jadhav-portfolio.netlify.app/">
+    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=6C5CE7&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Portfolio" />
+  </a>
 </div>
 
 <div align="center">
