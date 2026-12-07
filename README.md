@@ -27,10 +27,10 @@
 <table>
   <tr>
     <td align="center" width="110">
-      <img src="PASTE_EXCEL_LINK_HERE" height="48" alt="Microsoft Excel" /><br><sub><b>Excel</b></sub>
+      <img src="https://github.com/user-attachments/assets/ee42f7f8-fd7f-4662-864e-3d58082d9e50" height="48" alt="Microsoft Excel" /><br><sub><b>Excel</b></sub>
     </td>
     <td align="center" width="110">
-      <img src="PASTE_POWERBI_LINK_HERE" height="48" alt="Power BI" /><br><sub><b>Power BI</b></sub>
+      <img src="https://github.com/user-attachments/assets/4840595e-ab9f-4b20-97b4-3f7aa17a8f52" height="48" alt="Power BI" /><br><sub><b>Power BI</b></sub>
     </td>
     <td align="center" width="110">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="48" alt="SQL" /><br><sub><b>SQL</b></sub>
